@@ -263,6 +263,7 @@
 ### Terminal
 
 - [iTerm 2](https://www.iterm2.com/) - A terminal emulator. [![Open-Source Software][OSS Icon]](https://github.com/gnachman/iTerm2) ![Freeware][Freeware Icon]
+- [Tmuxer](https://github.com/ParthJadhav/Tmuxer) - Search and open tmux sessions in your preferred terminal. [![Open-Source Software][OSS Icon]](https://github.com/ParthJadhav/Tmuxer) ![Freeware][Freeware Icon]
 
 
 ### Utilities
